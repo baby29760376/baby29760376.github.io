@@ -2,7 +2,7 @@
 // 公開版只放佔位值。部署時請換成自己專案的 Project URL 與 anon (public) key
 // （Supabase Dashboard > Project Settings > API）。
 // 只能填 anon key，絕對不要填 service_role key。
-// 本機開發：複製 js/config.local.example.js 為 js/config.local.js（不進版控）即可覆寫，見 README。
+// 本機開發：依 README 自行建立 js/config.local.js（不進版控）即可覆寫。
 const SUPABASE_URL = window.SUPABASE_OVERRIDE?.url ?? 'https://YOUR-PROJECT-REF.supabase.co';
 const SUPABASE_ANON_KEY = window.SUPABASE_OVERRIDE?.anonKey ?? 'YOUR-SUPABASE-ANON-KEY';
 
