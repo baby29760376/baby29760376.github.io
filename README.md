@@ -15,11 +15,30 @@
 
 ## 本機開發
 
-連本機 Supabase 時不必修改 `js/config.js`：
+連本機 Supabase 時不必修改 `js/config.js`，改為自行建立 `js/config.local.js`（已被 gitignore，不進版控）。repository 不附任何 key，請從自己的本機 Supabase 取得：
 
-```bash
-cp js/config.local.example.js js/config.local.js   # 連本機 Supabase（此檔已被 gitignore）
-python3 -m http.server 3000                         # 開啟 http://localhost:3000
-```
+1. 在後端 repository 啟動本機 Supabase，並查看本機的 API URL 與 anon key：
 
-`js/config.local.js` 只在 `localhost` / `127.0.0.1` 載入，其他網域不會讀取。本機 Supabase 的啟動方式與測試帳號見後端 README。
+   ```bash
+   npx supabase start
+   npx supabase status
+   ```
+
+   輸出中的 `API URL`（通常是 `http://127.0.0.1:54321`）與 `anon key` 就是下一步要填的值。只填 anon key，不要填 `service_role key`。
+
+2. 回到本 repository，建立 `js/config.local.js`：
+
+   ```js
+   window.SUPABASE_OVERRIDE = {
+     url: 'http://127.0.0.1:54321',     // 上一步的 API URL
+     anonKey: '貼上上一步的 anon key'
+   };
+   ```
+
+3. 啟動靜態伺服器，開啟 http://localhost:3000：
+
+   ```bash
+   python3 -m http.server 3000
+   ```
+
+`js/config.local.js` 只在 `localhost` / `127.0.0.1` 載入，其他網域不會讀取；刪除或改名即改用 `js/config.js` 的設定。本機 Supabase 的測試帳號見後端 README。
