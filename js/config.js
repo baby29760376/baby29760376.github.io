@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // ── Supabase 設定（部署前必填）──────────────────────────────────────
 // 公開版只放佔位值。部署時請換成自己專案的 Project URL 與 anon (public) key
 // （Supabase Dashboard > Project Settings > API）。

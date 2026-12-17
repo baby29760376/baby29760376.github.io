@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // 登入頁面渲染
 
 function renderLoginPage() {

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // 主渲染函數
 
 function navigateTo(page) {
@@ -34,8 +36,8 @@ function renderNavigation() {
               <span class="text-2xl">👶</span>
             </div>
             <div>
-              <h1 class="text-lg md:text-2xl font-bold text-white drop-shadow-md break-words">托育人員鼓勵機制試辦計畫</h1>
-              <p class="text-xs text-yellow-100 hidden sm:block">Child Care Provider Incentive Pilot Program</p>
+              <h1 class="text-lg md:text-2xl font-bold text-white drop-shadow-md break-words">數位評價回饋機制</h1>
+              <p class="text-xs text-yellow-100 hidden sm:block">Digital Evaluation Feedback System</p>
             </div>
           </div>
 
