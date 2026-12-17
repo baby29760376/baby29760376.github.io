@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // 帳號更新頁面（首次登入設定新密碼、重設密碼）
 
 function renderAccountUpdatePage() {

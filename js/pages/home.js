@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // 首頁渲染
 
 function renderHomePage() {
@@ -7,7 +9,7 @@ function renderHomePage() {
     <div class="space-y-8">
       <!-- 歡迎橫幅 -->
       <div class="bg-gradient-to-r from-yellow-300 via-amber-300 to-yellow-400 rounded-2xl shadow-xl p-8 md:p-12 text-center">
-        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">歡迎來到托育人員鼓勵機制試辦計畫</h2>
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">歡迎使用數位評價回饋機制</h2>
         <p class="text-lg md:text-xl text-yellow-50 mb-6">提供專業的托育服務資訊與管理平台</p>
         ${!state.user ? `
           <button onclick="navigateTo('login')" class="px-8 py-3 bg-white text-yellow-600 rounded-full font-bold text-lg hover:bg-yellow-50 transition shadow-lg transform hover:scale-105">
