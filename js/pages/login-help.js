@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 新北市政府青年局
 // 登入協助頁面（忘記密碼／首次登入的聯絡方式）
 
 function renderLoginHelpPage() {
